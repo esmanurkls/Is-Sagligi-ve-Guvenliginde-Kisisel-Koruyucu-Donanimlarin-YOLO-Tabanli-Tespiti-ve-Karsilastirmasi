@@ -1,0 +1,25 @@
+train :  1064 satir
+valid :   133 satir
+test  :   133 satir
+
+train : 0 yinelenen satir
+valid : 0 yinelenen satir
+test  : 0 yinelenen satir
+
+Bolunmede gecen ama diskte olmayan goruntu: 0
+
+train  ile valid  ortak goruntu: 0
+train  ile test   ortak goruntu: 0
+valid  ile test   ortak goruntu: 0
+
+Bolunmelerdeki benzersiz goruntu : 1330
+Diskteki toplam goruntu          : 1330
+Hicbir bolumde yer almayan       : 0
+Bolunmede var, diskte yok        : 0
+
+Ayni icerikli goruntu grubu : 0
+Bunlardan FARKLI bolumlere yayilan (gercek sizinti): 0
+
+============================================================
+SONUC: SIZINTI YOK - bolunme guvenli, egitime gecilebilir.
+============================================================

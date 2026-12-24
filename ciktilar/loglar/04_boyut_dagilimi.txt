@@ -1,0 +1,30 @@
+Toplam nesne: 9209
+Farkli goruntu cozunurlugu sayisi: 793
+
+En sik 5 cozunurluk:
+    1200 x   800  ->   57 goruntu
+    1024 x   683  ->   35 goruntu
+    1280 x   720  ->   31 goruntu
+     800 x   533  ->   26 goruntu
+     600 x   400  ->   23 goruntu
+
+BOYUT DAGILIMI (Wu ve ark. esikleri)
+   kucuk (<= 32^2 px)   :  1249  (%13.6)
+   orta  (32^2 - 96^2)  :  2919  (%31.7)
+   buyuk (>= 96^2 px)   :  5041  (%54.7)
+
+BOYUT DAGILIMI - 640x640 AG GIRIS OLCEGINDE
+   kucuk :  2072  (%22.5)
+   orta  :  3448  (%37.4)
+   buyuk :  3689  (%40.1)
+   (Kaynak makale bildirimi: kucuk ~3945, orta 3587, buyuk 1677)
+
+SINIF BAZINDA KUCUK NESNE ORANI
+   person            74/3887  = %1.9
+   vest              83/1784  = %4.7
+   blue helmet      165/508   = %32.5
+   red helmet       218/536   = %40.7
+   white helmet     302/1195  = %25.3
+   yellow helmet    407/1299  = %31.3
+
+Grafikler kaydedildi: C:\Users\User\Desktop\ppe-yolo\ciktilar\sekiller

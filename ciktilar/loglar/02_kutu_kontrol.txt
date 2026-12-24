@@ -1,0 +1,12 @@
+Incelenen toplam etiket satiri: 9209
+
+5 alandan farkli satir     : 0
+Sayiya cevrilemeyen deger  : 0
+[0,1] araligi disinda      : 0
+Sifir alanli kutu          : 0
+Goruntu disina tasan kutu  : 0
+
+En kucuk kutu genisligi    : 0.004581
+En kucuk kutu yuksekligi   : 0.005556
+
+SONUC: TEMIZ

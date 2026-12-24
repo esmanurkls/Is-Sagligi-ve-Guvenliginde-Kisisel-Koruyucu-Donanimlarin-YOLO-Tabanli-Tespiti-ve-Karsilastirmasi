@@ -1,0 +1,12 @@
+train  -> train :  1064 goruntu,  1064 etiket
+valid  -> val   :   133 goruntu,   133 etiket
+test   -> test  :   133 goruntu,   133 etiket
+
+Toplam: 1330 goruntu, 1330 etiket
+
+DISKTEN DOGRULAMA:
+   train : images= 1064  labels= 1064  OK
+   val   : images=  133  labels=  133  OK
+   test  : images=  133  labels=  133  OK
+
+SONUC: YAPI HAZIR

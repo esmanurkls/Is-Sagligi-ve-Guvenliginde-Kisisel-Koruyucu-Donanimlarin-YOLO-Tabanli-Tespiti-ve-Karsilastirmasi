@@ -1,0 +1,43 @@
+# =============================================================================
+# Bu projenin calistirildigi ortamdaki paket surumleri.
+# Olcumler bu surumlerle yapilmistir; farkli surumlerde sonuclar degisebilir.
+#
+# ONEMLI - PyTorch kurulumu:
+#   Asagidaki torch/torchvision surumleri CUDA 12.8 icindir ve PyPI'dan
+#   DEGIL, PyTorch'un kendi dizininden kurulmalidir:
+#
+#     pip install torch==2.11.0 torchvision==0.26.0 \
+#         --index-url https://download.pytorch.org/whl/cu128
+#
+#   Sadece CPU kullanilacaksa:
+#     pip install torch torchvision
+#   (bu durumda egitim cok yavas olur, yalnizca cikarim icin onerilir)
+#
+# Kalan paketler icin:
+#     pip install -r requirements.txt
+# =============================================================================
+
+# --- Derin ogrenme cekirdegi (CUDA 12.8 dizininden kurulmali) ---
+torch==2.11.0
+torchvision==0.26.0
+
+# --- YOLOv5'in calismasi icin gerekenler ---
+ultralytics==8.4.239
+numpy==2.5.4
+opencv-python==5.1.0
+pillow==13.0.0
+pandas==3.1.2
+matplotlib==3.11.2
+pyyaml==6.0.5
+scipy==1.18.1
+requests
+tqdm
+psutil
+seaborn
+
+# --- Rapor uretimi ---
+# 09_word_olustur.py raporu SIU/IEEE Word sablonuna aktarmak icin kullanir
+python-docx==1.2.0
+
+# --- Rapor icin kaynak makaleden metin cikarma (istege bagli) ---
+pypdf

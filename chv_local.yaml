@@ -1,0 +1,41 @@
+# =============================================================================
+# chv_local.yaml - YOLOv5 veri seti yapilandirmasi (YEREL makine)
+#
+# YAML bicimi hakkinda:
+#   - "anahtar: deger" seklinde yazilir
+#   - GIRINTI ONEMLIDIR, bosluk ile yapilir (TAB kullanma, hata verir)
+#   - "#" ile baslayan satirlar yorumdur
+#
+# Colab icin ayri bir dosya hazirlanacak (chv_colab.yaml): tek fark "path".
+# =============================================================================
+
+# path: veri setinin KOK klasoru.
+# Mutlak yol kullaniyoruz ki egitim komutunu hangi klasorden calistirirsak
+# calistiralim belirsizlik olmasin.
+# DIKKAT: YAML'da "\" kacis karakteridir. Windows yolunda "/" kullan.
+path: C:/Users/User/Desktop/ppe-yolo/dataset
+
+# Asagidaki uc yol, yukaridaki "path" degerine GORECEDIR.
+# Egitim goruntuleri su klasorde aranir:
+#   C:/Users/User/Desktop/ppe-yolo/dataset/images/train
+#
+# YOLOv5 etiketleri bulmak icin bu yoldaki "images" kelimesini
+# "labels" ile degistirir -> dataset/labels/train
+train: images/train
+val: images/val
+test: images/test
+
+# nc = number of classes (sinif sayisi)
+nc: 6
+
+# names: sinif adlari. SIRA KRITIKTIR -- buradaki numara, etiket
+# dosyalarindaki sinif id'si ile birebir ayni olmali.
+# Bu sira annotations/README.md'den alindi ve 01_veri_kontrol.py ile dogrulandi
+# (beklenmeyen sinif id bulunmadi).
+names:
+  0: person
+  1: vest
+  2: blue helmet
+  3: red helmet
+  4: white helmet
+  5: yellow helmet

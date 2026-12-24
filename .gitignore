@@ -1,0 +1,51 @@
+# Sanal ortam ve Python artiklari
+.venv/
+__pycache__/
+*.pyc
+
+# Ucuncu taraflara ait, ayrica indirilmesi gereken icerik
+# (kurulum talimatlari README 5.1'de)
+data/
+dataset/
+yolov5/
+makale/
+
+# Egitilmis agirliklar: YOLOv5'in COCO agirliklarindan turetildigi icin
+# AGPL-3.0 kapsaminda, ayrica dosya basina 37 MB. Gerekirse Releases'e.
+*.pt
+
+# Buyuk ciktilar
+*.mp4
+*.zip
+
+# Duman testi ve parti boyutu deneme kosulari: nihai sonuclara dahil degil,
+# yalnizca kurulum dogrulamasi ve donanim siniri olcumu icindi
+ciktilar/duman_testi/
+ciktilar/egitim/deneme_*/
+
+# detect.py'nin 133 test goruntusu icin urettigi etiket dosyalari:
+# README 6'daki komutla yeniden uretilebilir
+ciktilar/ornek_tespit/*_tumtest/
+
+# YOLOv5'in urettigi egitim mozaigi ornekleri
+train_batch*.jpg
+
+# Hocanin verdigi sablon (ucuncu tarafa ait)
+rapor/proje formati*.docx
+
+# Kisisel calisma belgeleri ve onlari ureten betikler:
+# bunlar yayimlanacak proje degil, kendi hazirlik notlarim
+rapor/calisma_dokumani.md
+rapor/aciklamalar.md
+rapor/rapor_kisa.md
+rapor/sunum_kiti.md
+rapor/rapor_taslak.md
+rapor/_aciklamasiz_ogeler.txt
+rapor/220229011_calisma_notlari.*
+rapor/220229011_aciklamali_rapor.*
+rapor/220229011_rapor_kisa.*
+rapor/220229011_sunum_kiti.*
+scripts/11_calisma_pdf.py
+scripts/13_aciklamali_rapor.py
+scripts/14_kisa_rapor.py
+scripts/15_sunum_kiti.py

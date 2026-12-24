@@ -1,0 +1,14 @@
+Goruntu sayisi: 1330
+Etiket dosyasi olmayan goruntu: 0
+Bos etiket dosyasi: 0
+Toplam nesne sayisi: 9209
+
+Sinif dagilimi:
+  0  person          3887  (%42.2)
+  1  vest            1784  (%19.4)
+  2  blue helmet      508  (%5.5)
+  3  red helmet       536  (%5.8)
+  4  white helmet    1195  (%13.0)
+  5  yellow helmet   1299  (%14.1)
+
+Beklenmeyen sinif id: yok

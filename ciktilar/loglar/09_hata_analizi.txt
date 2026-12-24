@@ -1,0 +1,25 @@
+BULUNAN VE KACIRILAN NESNELERIN MEDYAN ALANI (640 olceginde, piksel kare)
+sinif          model     bulunan   medyan  kacan   medyan   oran
+----------------------------------------------------------------
+person         yolov5s       395    15792     55     1793   8.8x
+person         yolov5m       403    15071     47     1597   9.4x
+vest           yolov5s       183     5625     34     1385   4.1x
+vest           yolov5m       190     5174     27     1104   4.7x
+blue helmet    yolov5s        36     1397      8      109  12.8x
+blue helmet    yolov5m        34     1497     10      132  11.3x
+red helmet     yolov5s        46      755      4      165   4.6x
+red helmet     yolov5m        46      755      4      118   6.4x
+white helmet   yolov5s       153      758     23      243   3.1x
+white helmet   yolov5m       158      784     18      273   2.9x
+yellow helmet  yolov5s       136     1340     11      134  10.0x
+yellow helmet  yolov5m       134     1390     13      200   6.9x
+
+TEST KUMESINDE KUCUK NESNE ORANI VE KACIRMA ORANI
+sinif            kucuk/toplam  kucuk%  kacirma% s  kacirma% m
+-------------------------------------------------------------
+person                 33/450    7.3%       12.2%       10.4%
+vest                   38/217   17.5%       15.7%       12.4%
+blue helmet             21/44   47.7%       18.2%       22.7%
+red helmet              35/50   70.0%        8.0%        8.0%
+white helmet          109/176   61.9%       13.1%       10.2%
+yellow helmet          71/147   48.3%        7.5%        8.8%

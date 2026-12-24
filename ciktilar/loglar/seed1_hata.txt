@@ -1,0 +1,8 @@
+python.exe : From https://github.com/ultralytics/yolov5
+At C:\Users\User\Desktop\ppe-yolo\scripts\egitim_seed1.ps1:48 char:1
++ & $PY train.py @ORTAK --weights yolov5s.pt --name yolov5s_chv_seed1 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (From https://gi...ralytics/yolov5:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   7b7e259..8d82701  master     -> origin/master
