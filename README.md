@@ -243,8 +243,9 @@ ppe-yolo/
     └── 220229011_rapor.pdf   ayni raporun PDF ciktisi
 ```
 
-Veri seti, YOLOv5 klonu, sanal ortam ve eğitilmiş ağırlık dosyaları bu
-depoya dahil **değildir**; nedenleri 5.1 ve 9. bölümlerde açıklanmıştır.
+Veri seti, YOLOv5 klonu ve sanal ortam bu depoya dahil **değildir** (bkz.
+5.1). Eğitilmiş ağırlıklar ise depo yerine
+[Releases](../../releases/tag/v1.0) altında yayımlanmıştır (bkz. 5.2).
 
 ---
 
@@ -286,6 +287,25 @@ cd yolov5 && git checkout 97def9862e && cd ..
 
 `chv_local.yaml` içindeki `path` alanı mutlak yol içerir; projeyi başka bir
 dizine taşırsanız bu satırı güncelleyin.
+
+### 5.2 Eğitilmiş ağırlıklar
+
+Dört koşunun `best.pt` dosyaları depo boyutunu şişirmemek için
+[**Releases → v1.0**](../../releases/tag/v1.0) altında yayımlanmıştır:
+
+| Dosya | Model | Tohum |
+|---|---|---|
+| `yolov5s_chv_seed0_best.pt` | YOLOv5s | 0 |
+| `yolov5m_chv_seed0_best.pt` | YOLOv5m | 0 |
+| `yolov5s_chv_seed1_best.pt` | YOLOv5s | 1 |
+| `yolov5m_chv_seed1_best.pt` | YOLOv5m | 1 |
+
+Modeli yeniden eğitmeden denemek isterseniz bu dosyaları indirip
+`detect.py` veya `val.py` ile doğrudan kullanabilirsiniz.
+
+> **Dikkat:** Bu ağırlıklar YOLOv5'in COCO ön eğitimli ağırlıklarından ince
+> ayarla türetildiği için **AGPL-3.0** kapsamındadır; deponun MIT lisansı
+> yalnızca koda aittir (bkz. 11. bölüm).
 
 ---
 
