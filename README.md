@@ -454,24 +454,80 @@ Geliştirilmesi gereken yönleri önem sırasına göre yazıyorum.
 
 ---
 
-## 10. Kaynak ve lisans
+## 10. Atıflar
 
-Z. Wang, Y. Wu, L. Yang, A. Thirunavukarasu, C. Evison ve Y. Zhao,
-"Fast Personal Protective Equipment Detection for Real Construction Sites
-Using Deep Learning Approaches," *Sensors*, c. 21, s. 10, 3478, 2021.
-doi: [10.3390/s21103478](https://doi.org/10.3390/s21103478)
+### Referans makale
 
-Makale **CC BY 4.0** lisansıyla açık erişimdir. CHV veri seti yazarların
-kendi deposunda yayımlanmıştır:
-[ZijianWang1995/ppe_detection](https://github.com/ZijianWang1995/ppe_detection).
-Veri setindeki görüntüler GDUT-HWD ve SHWD açık veri setlerinden
-derlenmiştir.
+Bu çalışmanın yöntemi aşağıdaki makaleden alınmıştır. Uygulama ve bütün
+ölçümler bana aittir; makalenin sonuçları raporda ayrı bir tabloda, kendi
+sonuçlarımdan ayrılarak sunulmuştur.
 
-YOLOv5, Ultralytics tarafından **AGPL-3.0** lisansıyla yayımlanmaktadır ve
-bu depoya dahil edilmemiştir; kurulum bölümündeki komutlarla ayrıca
-klonlanması gerekir. Bu depodaki eğitim ve çözümleme betikleri YOLOv5'i
-komut satırından çağırır, kodunu içermez.
+> Z. Wang, Y. Wu, L. Yang, A. Thirunavukarasu, C. Evison ve Y. Zhao,
+> "Fast Personal Protective Equipment Detection for Real Construction Sites
+> Using Deep Learning Approaches," *Sensors*, c. 21, s. 10, 3478, 2021.
+> doi: [10.3390/s21103478](https://doi.org/10.3390/s21103478)
 
-Depodaki betikler, rapor ve çözümlemeler bana aittir ve akademik kullanım
-içindir. Veri seti ile kaynak makale üçüncü taraflara aittir; onların
-lisans koşulları geçerlidir.
+```bibtex
+@article{wang2021fast,
+  title   = {Fast Personal Protective Equipment Detection for Real
+             Construction Sites Using Deep Learning Approaches},
+  author  = {Wang, Zijian and Wu, Yimin and Yang, Lichao and
+             Thirunavukarasu, Arjun and Evison, Colin and Zhao, Yifan},
+  journal = {Sensors},
+  volume  = {21},
+  number  = {10},
+  pages   = {3478},
+  year    = {2021},
+  doi     = {10.3390/s21103478}
+}
+```
+
+Makale **CC BY 4.0** lisansıyla açık erişimdir.
+
+### Veri seti
+
+CHV (Color Helmet and Vest) veri seti makalenin yazarları tarafından
+yayımlanmıştır ve bu depoya dahil **değildir**:
+
+- **CHV** — [ZijianWang1995/ppe_detection](https://github.com/ZijianWang1995/ppe_detection)
+
+Makalenin bildirdiğine göre CHV'deki görüntüler iki açık veri setinden
+derlenmiştir; onlara da atıf veriyorum:
+
+- **GDUT-HWD** — [wujixiu/helmet-detection](https://github.com/wujixiu/helmet-detection/tree/master/hardhat-wearing-detection)
+- **SHWD** — [njvisionpower/Safety-Helmet-Wearing-Dataset](https://github.com/njvisionpower/Safety-Helmet-Wearing-Dataset)
+
+### Kullanılan model uygulaması
+
+- **YOLOv5** — [ultralytics/yolov5](https://github.com/ultralytics/yolov5),
+  bu çalışmada kullanılan sürüm: commit `97def9862e`.
+  Ultralytics tarafından **AGPL-3.0** lisansıyla yayımlanmaktadır.
+
+Ön eğitimli ağırlıklar COCO (Common Objects in Context) veri setinin
+`train2017` bölümünde eğitilmiştir (118 287 görüntü, 80 sınıf).
+
+---
+
+## 11. Lisans
+
+Bu depodaki kodlar, betikler ve çözümlemeler **MIT lisansı** altındadır
+(bkz. [LICENSE](LICENSE)). Serbestçe kullanabilir, değiştirebilir ve
+dağıtabilirsiniz; tek koşul telif bildiriminin korunmasıdır.
+
+Lisans kapsamına girmeyen, üçüncü taraflara ait olan ve kendi koşulları
+geçerli olan içerik:
+
+| İçerik | Sahibi / Lisansı |
+|---|---|
+| CHV veri seti ve kaynak görüntüler | Wang ve ark. / GDUT-HWD / SHWD |
+| Referans makale | Wang ve ark., CC BY 4.0 |
+| YOLOv5 | Ultralytics, AGPL-3.0 |
+| Proje raporu (`rapor/`) | Bana ait, akademik kullanım içindir |
+
+YOLOv5 bu depoya dahil edilmemiştir; kurulum bölümündeki komutlarla ayrıca
+klonlanması gerekir. Betiklerin tamamı YOLOv5'i komut satırından çağırır.
+Tek istisna `scripts/07_ornek_tespit_sekil.py`: bu betik, `detect.py` ile
+birebir aynı kutu renklerini ve etiket biçimini üretebilmek için
+Ultralytics'in `Annotator` yardımcı sınıfını içe aktarır. Dolayısıyla bu
+betiği çalıştırmak AGPL-3.0 lisanslı bir kütüphane gerektirir — bağımlılığın
+lisansı burada ayrıca geçerlidir.
